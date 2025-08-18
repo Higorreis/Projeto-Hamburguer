@@ -3,9 +3,14 @@ const increase = document.getElementById('map')
 const reduce = document.getElementById('reduce')
 const filter = document.getElementById('filter')
 const ul = document.getElementById('ul')
-
-
 let myList = ''
+
+function formatCurrency(value){
+  return value.toLocaleString('pt-BR', {
+    style: 'currency',
+    currency: 'BRL'
+  })
+}
 
 function forAllItens(array) {
   myList = ''
@@ -14,7 +19,7 @@ function forAllItens(array) {
     <li>
       <img src=${product.src}>
       <h5>${product.name}</h5>
-      <p>R$ ${product.price.toFixed(2)}</p>
+      <p>${formatCurrency(product.price)}</p>
     </li>
     `
   })
@@ -37,7 +42,7 @@ function reduceAllItens() {
 
   ul.innerHTML = `
 <div style='display: flex; justify-content: center;  align-items: center;'>
-<p style='background-color:white;padding: 20px; border-radius: 10px;  font-size: 20px;'>A Soma dos Produtos é:<strong>R$ ${myList}</strong></p>
+<p style='background-color:white;padding: 20px; border-radius: 10px;  font-size: 20px;'>A Soma dos Produtos é:<strong>R$ ${formatCurrency(myList)}</strong></p>
 </div>
 `
 }
