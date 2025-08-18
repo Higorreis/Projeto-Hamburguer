@@ -26,12 +26,11 @@ https://github.com/user-attachments/assets/7e9e575f-a2de-410e-87e7-4d3038b0676d
 ---
 
 ## 🛠️ Tecnologias utilizadas
-
-- **HTML5**
-- **CSS3**
-- **JavaScript (ES6+)**
-
+<div display=flex>
+<img align="center" alt="Higor-HTML" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg">
+<img align="center" height="30" width="40 "src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" /> 
+<img align="center" height="30" width="40 " src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" />
+</div>
 ---
 
-## 📂 Estrutura do projeto
 
