@@ -80,3 +80,32 @@ body{
     font-weight: bold;
     color: rgb(29, 90, 16);
 }
+
+@media screen and (max-width:375px) {
+   
+    
+    .header-container{
+        display: grid;
+        grid-template-columns: 100px 100px;
+        width: auto;
+        padding: 5px;
+        justify-content: center;
+        gap: 8px;
+    }
+    .header button{
+        text-align: center;
+        width: auto;
+        font-size: 9px;
+        height: 80px;   
+    }
+    .section ul{
+        display: grid;
+        grid-template-columns: 250px;
+    }
+    .section ul li h5{
+        font-size: 18px;
+    }
+    .section ul li p{
+        font-size: 15px;
+    }
+}
