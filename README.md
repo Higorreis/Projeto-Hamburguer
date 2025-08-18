@@ -1,6 +1,6 @@
 # 🍔 DevClu Burger
 
-Um projeto em **HTML, CSS e JavaScript** que simula um cardápio interativo de hamburgueria, utilizando os principais métodos de manipulação de arrays do JavaScript:
+Um projeto em **HTML, CSS e JavaScript** que simula um cardápio interativo de hamburgueria na versão desktop e mobile totalmente responsivo, utilizando os principais métodos de manipulação de arrays do JavaScript:
 
 - `forEach`
 - `map`
@@ -33,4 +33,6 @@ https://github.com/user-attachments/assets/7e9e575f-a2de-410e-87e7-4d3038b0676d
 </div>
 ---
 
+## 🛠️ Link do Projeto
+https://higorreis.github.io/Projeto-Hamburguer/
 
