@@ -1,4 +1,4 @@
-# 🍔 DevClu Burger
+# 🍔 DevClub Burger
 
 Um projeto em **HTML, CSS e JavaScript** que simula um cardápio interativo de hamburgueria na versão desktop e mobile totalmente responsivo, utilizando os principais métodos de manipulação de arrays do JavaScript:
 
