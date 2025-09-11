@@ -34,5 +34,5 @@ https://github.com/user-attachments/assets/7e9e575f-a2de-410e-87e7-4d3038b0676d
 ---
 
 ## 🛠️ Link do Projeto
-https://higorreis.github.io/Projeto-Hamburguer/
+https://projeto-hamburguer-iota.vercel.app/
 
